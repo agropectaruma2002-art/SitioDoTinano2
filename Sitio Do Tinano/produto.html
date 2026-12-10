@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produto - Sabor Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <a href="index.html" class="marca-topo">
+        <img src="images/logo.png" alt="Logo Sabor Artesanal" class="logo" onerror="this.style.display='none'">
+        <p class="slogan">Sabor Artesanal</p>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a href="categoria.html?slug=conservas">Conservas</a>
+        <a href="categoria.html?slug=doces">Doces</a>
+        <a href="categoria.html?slug=frutas">Frutas</a>
+      </nav>
+    </header>
+
+    <div class="pagina-detalhe">
+      <a href="index.html" class="voltar" id="voltar">← Voltar</a>
+      <div id="produto-container"></div>
+    </div>
+  </div>
+
+  <script src="js/produtos.js"></script>
+  <script src="js/produto.js"></script>
+</body>
+</html>
