@@ -27,7 +27,7 @@ const conservas = [
   },
   {
     id: 2,
-    nome: 'Pepinos Clássicos',
+    nome: 'Pepino Azedo',
     categoria: 'conservas',
     marca: 'Conserva',
     descricao: 'Pepinos crocantes na conserva tradicional. Ótimos em hambúrgueres, sanduíches e tábuas de frios.',
